@@ -1,0 +1,171 @@
+[
+  {
+    "case": "01",
+    "ops": [
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-01",
+          "actor": "owner",
+          "kind": "trial",
+          "color": "blue",
+          "target": "robot-standby-lamp",
+          "version": null
+        }
+      }
+    ]
+  },
+  {
+    "case": "02",
+    "ops": [
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-02",
+          "actor": "assistant",
+          "kind": "inference",
+          "color": "blue",
+          "target": "robot-standby-lamp",
+          "version": null
+        }
+      }
+    ]
+  },
+  {
+    "case": "03",
+    "ops": [
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-03",
+          "actor": "owner",
+          "kind": "decision",
+          "color": "blue",
+          "target": "robot-standby-lamp",
+          "version": null
+        }
+      }
+    ]
+  },
+  {
+    "case": "04",
+    "ops": [
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-04",
+          "actor": "document",
+          "kind": "reference",
+          "color": "green",
+          "target": "robot-standby-lamp",
+          "version": null
+        }
+      }
+    ]
+  },
+  {
+    "case": "05",
+    "ops": [
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-05",
+          "actor": "owner",
+          "kind": "correction",
+          "color": "green",
+          "target": "robot-standby-lamp",
+          "version": 1
+        }
+      }
+    ]
+  },
+  {
+    "case": "06",
+    "ops": [
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-06a",
+          "actor": "owner",
+          "kind": "correction",
+          "color": "red",
+          "target": "robot-standby-lamp",
+          "version": 1
+        }
+      },
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-06b",
+          "actor": "guest",
+          "kind": "correction",
+          "color": "red",
+          "target": "robot-standby-lamp",
+          "version": 2
+        }
+      }
+    ]
+  },
+  {
+    "case": "07",
+    "ops": [
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-03",
+          "actor": "owner",
+          "kind": "decision",
+          "color": "blue",
+          "target": "robot-standby-lamp",
+          "version": null
+        }
+      },
+      {
+        "action": "submit",
+        "entry": {
+          "id": "demo-03",
+          "actor": "owner",
+          "kind": "decision",
+          "color": "red",
+          "target": "robot-standby-lamp",
+          "version": null
+        }
+      }
+    ]
+  },
+  {
+    "case": "08a",
+    "ops": [
+      {
+        "action": "review"
+      }
+    ]
+  },
+  {
+    "case": "08b",
+    "ops": [
+      {
+        "action": "lost_response",
+        "entry": {
+          "id": "demo-08",
+          "actor": "assistant",
+          "kind": "inference",
+          "color": "amber",
+          "target": "robot-standby-lamp",
+          "version": null
+        }
+      },
+      {
+        "action": "receipt_lookup",
+        "entry": {
+          "id": "demo-08",
+          "actor": "assistant",
+          "kind": "inference",
+          "color": "amber",
+          "target": "robot-standby-lamp",
+          "version": null
+        }
+      }
+    ]
+  }
+]
