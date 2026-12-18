@@ -41,7 +41,7 @@ python3 -m unittest discover -s demo -p "test_*.py"
 | Pythonが見つからない | 公式インストーラーでPython 3を入れ、ターミナルを開き直す |
 | `No module named 'sqlite3'` | SQLite付きPythonに変更。サードパーティの同名パッケージで置き換えない |
 | `demo/run.py` がない | フォルダの位置と展開結果を確認 |
-| `cases.json` がない | フォルダの位置と展開結果を確認 |
+| `cases.json` が読めない | `run.py` と同じフォルダに配布版があるか確認 |
 | テストが0件 | 展開場所と `-s demo -p "test_*.py"` を確認。0件は合格と扱わない |
 
 毎回メモリ内DBから開始し、終了すると履歴は消えます。初期化は再実行だけ。別のDBを消したり、環境変数やファイルへ秘密を書いたりする操作は不要です。Pythonが作るキャッシュを避けたい場合は `python3 -B` または `py -3 -B` を使えます。
