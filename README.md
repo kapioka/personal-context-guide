@@ -41,3 +41,11 @@ python -m unittest discover -s demo -p "test_*.py"
 ## noteの特集
 
 [「青もいいね」が、なぜ「青に決めた」になるのか（全4回の入口）](https://note.com/open_koala1852/n/n1bd193da588a)
+
+
+## 自己設置版の技術資料
+
+- [リレーションとDreamingの設計](docs/vnext-self-host-technical-article.md)
+- [導入と受入確認の手順](docs/vnext-self-host-install-runbook.md)
+
+公開したのは技術資料です。自己設置キットの実行コード・ZIPは未配布です。このリポジトリの公開デモは引き続き上の手順で試せます。
